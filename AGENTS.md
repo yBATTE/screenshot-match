@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- The marketing experience lives at `/`; legal content uses standalone routes so every public page has its own metadata.
+- Keep product illustrations as reusable React mockups rather than remote screenshots so industry tabs and product tours stay fast and honest about being illustrative.
+- Commercial submissions go through a validated TanStack server function into private Lovable Cloud storage; the existing LB Business dashboard remains an external product destination.
